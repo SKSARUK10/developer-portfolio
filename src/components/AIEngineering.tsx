@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowDown, Brain, Sparkles, BookOpen } from 'lucide-react';
+import { ArrowDown, Brain, Sparkles } from 'lucide-react';
 import { aiProgression, aiTechnologies } from '@/data/portfolio';
 import SectionHeading from './SectionHeading';
 import { usePrefersReducedMotion, staggerContainer, fadeUpItem, sectionViewport } from '@/lib/animations';
@@ -13,7 +13,7 @@ export default function AIEngineering() {
         <SectionHeading
           eyebrow="AI & LLM Engineering"
           title="AI as an additional engineering capability."
-          description="Building practical experience with AI/LLM applications. This is a growing specialization — distinct from professional employment experience."
+          description="AI and LLM engineering, built on 2+ years of production backend experience."
         />
 
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
@@ -25,7 +25,7 @@ export default function AIEngineering() {
             transition={{ duration: 0.5, ease: 'easeOut' }}
           >
             <h3 className="text-sm font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-500 mb-6">
-              Learning Progression
+              AI Journey
             </h3>
             <div className="space-y-1">
               {aiProgression.map((step, i) => (
@@ -35,7 +35,7 @@ export default function AIEngineering() {
                       className={`w-8 h-8 rounded-lg flex items-center justify-center text-[10px] font-bold font-mono ${
                         step.status === 'Professional'
                           ? 'bg-brand-500 text-white'
-                          : step.status === 'Building'
+                          : step.status === 'Building' || step.status === 'Learned'
                           ? 'bg-accent-500 text-white'
                           : 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
                       }`}
@@ -55,7 +55,7 @@ export default function AIEngineering() {
                         className={`px-2 py-0.5 rounded text-[10px] font-mono font-semibold ${
                           step.status === 'Professional'
                             ? 'bg-brand-100 dark:bg-brand-950/40 text-brand-700 dark:text-brand-400'
-                            : step.status === 'Building'
+                            : step.status === 'Building' || step.status === 'Learned'
                             ? 'bg-accent-100 dark:bg-accent-950/40 text-accent-700 dark:text-accent-400'
                             : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'
                         }`}
@@ -93,9 +93,7 @@ export default function AIEngineering() {
                   className="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 hover:border-brand-300 dark:hover:border-brand-700 transition-colors"
                 >
                   <div className="flex items-center gap-2 mb-1.5">
-                    {tech.status === 'Currently Exploring' ? (
-                      <BookOpen className="w-3.5 h-3.5 text-amber-500" />
-                    ) : tech.status === 'Building' ? (
+                    {tech.status === 'Building' || tech.status === 'Learned' ? (
                       <Sparkles className="w-3.5 h-3.5 text-accent-500" />
                     ) : (
                       <Brain className="w-3.5 h-3.5 text-brand-500" />
@@ -106,9 +104,9 @@ export default function AIEngineering() {
                   </div>
                   <span
                     className={`text-[10px] font-mono ${
-                      tech.status === 'Currently Exploring'
-                        ? 'text-amber-600 dark:text-amber-500'
-                        : 'text-accent-600 dark:text-accent-500'
+                      tech.status === 'Building' || tech.status === 'Learned'
+                        ? 'text-accent-600 dark:text-accent-500'
+                        : 'text-amber-600 dark:text-amber-500'
                     }`}
                   >
                     {tech.status}

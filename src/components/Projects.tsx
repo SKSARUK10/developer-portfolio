@@ -15,7 +15,7 @@ export default function Projects() {
         <SectionHeading
           eyebrow="Featured Projects"
           title="Production systems I've built."
-          description="Real backend systems, APIs, and applications built for production — not tutorials or toy projects."
+          description="Production systems, APIs, and applications I've built - including personal AI projects, not tutorials or toy projects."
         />
 
         {/* Featured projects */}

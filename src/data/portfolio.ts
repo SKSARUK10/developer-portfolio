@@ -1,15 +1,12 @@
 export const profile = {
-  name: 'SK SARUK ALI',
-  title: 'Node.js & MERN Full-Stack Developer',
-  positioning: 'Backend-focused MERN Developer',
-  secondaryPositioning: 'AI / LLM Application Developer',
+  name: 'Sk Saruk Ali',
+  title: 'Node.js Backend Developer | AI-Enabled Backend Developer',
   experience: '2+ years professional experience',
   location: 'Kolaghat, West Bengal, India',
   email: 'saruksoft2000@gmail.com',
-  linkedinUrl: 'https://www.linkedin.com/in/sk-saruk-ali-b6723a207/',
-  githubUrl: 'https://github.com/SKSARUK10?tab=repositories',
+  linkedinUrl: 'https://linkedin.com/in/sk-saruk-ali-b6723a207',
+  githubUrl: 'https://github.com/SKSARUK10',
   availability: 'Immediate Joiner',
-  noticePeriod: '30 days notice period',
   openToRelocate: [
     'Kolkata',
     'Bhubaneswar',
@@ -22,37 +19,40 @@ export const profile = {
     'Delhi NCR',
   ],
   resumeUrl: '', // TODO: Replace with actual resume URL
-  tagline: 'Building production-ready APIs, scalable applications, and practical AI-powered solutions.',
+  tagline: 'Building production REST APIs, scalable Node.js backend systems, and practical AI-powered solutions.',
   supportingText:
-    '2+ years of professional experience across Node.js, Express.js, React.js, Next.js, MongoDB, PostgreSQL, REST APIs, authentication, RBAC, and production application development.',
+    '2+ years of professional experience with Node.js, Express.js, PostgreSQL, MongoDB, Redis, and Stripe - now building with Python, FastAPI, and LangChain.',
   heroTechChips: [
     'Node.js',
     'TypeScript',
-    'MongoDB',
     'PostgreSQL',
+    'MongoDB',
+    'Redis',
+    'Stripe',
+    'Python',
+    'FastAPI',
+    'LangChain',
     'React',
     'Next.js',
-    'REST APIs',
-    'AI / LLM',
   ],
 };
 
 export const aboutText = {
   primary:
-    'Full-Stack Developer with 2+ years of professional experience in the Node.js/MERN ecosystem, with stronger focus on backend engineering, REST API development, database architecture, authentication, RBAC, and scalable application development.',
+    'Node.js Backend Developer with 2+ years of professional experience in backend engineering, REST API development, database architecture, authentication, RBAC, and scalable application development.',
   domains:
     'Worked on production applications across gaming, HR management, healthcare directories, civic-tech, and mobile platforms.',
   ai:
     'Also building practical experience with Python and AI/LLM application development, including OpenAI API integrations, AI agents, tool/function calling, RAG, MCP, LangChain, FastAPI, and CrewAI.',
   aiNote:
-    'AI/LLM work is an additional growing specialization — distinct from professional employment experience.',
+    'AI and LLM engineering, built on 2+ years of production backend experience.',
 };
 
 export const experiences = [
   {
     company: 'Teamgrid Solutions Private Limited',
     role: 'Associate Application Developer',
-    period: 'July 2024 – Present',
+    period: 'July 2024 - Present',
     location: 'Greater Kolkata Area, India',
     current: true,
     responsibilities: [
@@ -69,9 +69,9 @@ export const experiences = [
     ],
   },
   {
-    company: 'OS4ED – Open Solutions for Education, Inc.',
+    company: 'OS4ED - Open Solutions for Education, Inc.',
     role: 'Full-Stack Developer (Trainee)',
-    period: 'June 2023 – March 2024',
+    period: 'June 2023 - March 2024',
     location: 'Kolkata, West Bengal, India',
     current: false,
     responsibilities: [
@@ -89,6 +89,7 @@ export type Project = {
   id: string;
   name: string;
   category: string;
+  status?: 'Completed' | 'In Progress' | 'In Development';
   label?: string;
   description: string;
   contribution?: string;
@@ -103,10 +104,10 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: 'bracketocracy',
-    name: 'Bracketocracy',
+    name: 'Gaming Tournament Platform',
     category: 'Gaming / Tournament Platform',
     description:
-      'Backend for a gaming tournament ecosystem: 64-team brackets, automated match progression, score updates, and round-by-round advancement.',
+      'Bracketocracy backend for a gaming tournament ecosystem: 64-team brackets, automated match progression, score updates, and round-by-round advancement.',
     contribution: 'Designed and developed backend functionality and tournament progression logic.',
     techStack: ['Node.js', 'Express.js', 'MongoDB', 'REST APIs'],
     highlights: [
@@ -125,7 +126,7 @@ export const projects: Project[] = [
   },
   {
     id: 'hr-system',
-    name: 'Multi-Tenant HR Management System',
+    name: 'Multi-tenant HR Management System',
     category: 'HR / SaaS',
     description:
       'Multi-tenant HR management platform covering employee, role, organization, and permission management with complete data isolation per tenant.',
@@ -147,10 +148,10 @@ export const projects: Project[] = [
   },
   {
     id: 'herplan',
-    name: 'HerPlan',
+    name: 'Childcare Directory Platform',
     category: 'Healthcare / Directory Platform',
     description:
-      'Backend services for a childcare provider directory with 4,000+ listings, advanced search, filtering, and geolocation-based queries.',
+      'HerPlan backend services for a childcare provider directory with 4,000+ listings, advanced search, filtering, and geolocation-based queries.',
     techStack: ['Node.js', 'PostgreSQL', 'REST APIs'],
     highlights: [
       '4,000+ provider listings',
@@ -164,11 +165,11 @@ export const projects: Project[] = [
     liveUrl: '',
     featured: true,
     caseStudy:
-      'HerPlan required efficient querying across 4,000+ provider listings with geolocation-based search. PostgreSQL was chosen for its robust geospatial query support. Database indexing on frequently queried columns (location, category, availability) combined with query optimization techniques brought API response times to sub-200ms under load. The backend supports complex filtering combinations including proximity, service type, and availability — all served through clean REST API endpoints.',
+      'HerPlan required efficient querying across 4,000+ provider listings with geolocation-based search. PostgreSQL was chosen for its robust geospatial query support. Database indexing on frequently queried columns (location, category, availability) combined with query optimization techniques brought API response times to sub-200ms under load. The backend supports complex filtering combinations including proximity, service type, and availability - all served through clean REST API endpoints.',
   },
   {
     id: 'bible-app',
-    name: 'Supabase Bible Mobile Applications',
+    name: 'Bible Mobile App',
     category: 'Mobile / Offline-first',
     description:
       'Cross-device Bible mobile apps with offline-first synchronization, Row Level Security, realtime subscriptions, and SQLite persistence.',
@@ -190,12 +191,13 @@ export const projects: Project[] = [
   },
   {
     id: 'legislator-scorecard',
-    name: 'Legislator Scorecard System',
+    name: 'Legislator Scorecard Platform',
     category: 'Civic Tech',
     description:
-      'Backend API for a legislator scorecard platform — managing senators, representatives, votes, activities, and scorecard publishing for the admin dashboard and public UI.',
-    techStack: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'REST APIs', 'JWT'],
+      'Backend APIs and an admin dashboard UI for a legislator scorecard platform, covering senators, representatives, votes, activities, and scorecard publishing.',
+    techStack: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'REST APIs', 'JWT', 'React', 'Vite', 'Tailwind CSS'],
     highlights: [
+      'Admin dashboard UI built with React, Vite, and Tailwind CSS',
       'Senator & representative CRUD',
       'Votes & activities management',
       'Admin / Editor review-and-publish workflow',
@@ -206,34 +208,57 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/tgs-saruk/Scorecard_Backend',
     liveUrl: '',
     caseStudy:
-      'The scorecard backend is a layered Node.js/Express service with config, controllers, models, routes, middlewares, validation, and helper modules over MongoDB (Mongoose). It supports a two-role workflow: editors draft changes to senators, representatives, votes, and activities, while admins review, approve, publish, or reject — only admins can delete records or publish live. Legislator, bill, and vote data is fetched from the Quorum API, with JWT-protected endpoints, file uploads, bulk update helpers, and cleanup scripts keeping the dataset consistent. It powers both the admin dashboard and the public scorecard frontend.',
+      'The scorecard backend is a layered Node.js/Express service with config, controllers, models, routes, middlewares, validation, and helper modules over MongoDB (Mongoose). It supports a two-role workflow: editors draft changes to senators, representatives, votes, and activities, while admins review, approve, publish, or reject - only admins can delete records or publish live. Legislator, bill, and vote data is fetched from the Quorum API, with JWT-protected endpoints, file uploads, bulk update helpers, and cleanup scripts keeping the dataset consistent. I built the admin dashboard UI with React, Vite, and Tailwind CSS on top of these APIs.',
   },
   {
     id: 'documind-ai',
     name: 'DocuMind AI',
-    category: 'AI / MERN',
-    label: 'Personal / Open-Source Project',
+    category: 'AI / RAG',
+    status: 'Completed',
+    label: 'Personal Project',
     description:
-      'Full-stack AI document assistant that turns PDFs into conversations — upload a document, ask questions in plain language, and get answers grounded in retrieved content with cited source pages.',
+      'AI document assistant that lets you upload PDF, CSV, XLS, and XLSX files and ask questions in plain language. Answers are grounded in the document and include source page or sheet references.',
     techStack: ['React', 'Node.js', 'Express.js', 'Python', 'FastAPI', 'MongoDB', 'FAISS'],
     highlights: [
       'Three-service architecture: React, Node.js/Express, FastAPI',
-      'RAG pipeline: PDF → chunks → embeddings → FAISS → LLM',
+      'RAG pipeline: PDF -> chunks -> embeddings -> FAISS -> LLM',
       'Answers with source / page citations',
-      'FastAPI AI service live with config, CORS, and tests',
-      'JWT auth, chat history, MCP integration roadmap',
-      'Free-tier deployment plan: Netlify, Render, Atlas',
+      'FastAPI AI service with health checks, config, CORS, and tests',
+      'Multi-format upload: PDF, CSV, XLS, and XLSX',
+      'Source page and sheet references on every answer',
     ],
     githubUrl: 'https://github.com/SKSARUK10/documind-ai',
     liveUrl: '',
     caseStudy:
-      'DocuMind AI separates the system into three deployable services: a React + Vite frontend, a Node.js/Express backend that owns auth, users, document metadata, and chat history, and a Python FastAPI AI service that owns PDF processing, chunking, embeddings, FAISS retrieval, and LLM interaction. Page numbers are preserved through extraction and chunking so every answer can cite its source pages. Phases 0 and 1 are complete — the FastAPI service runs with /health, .env config loading, CORS, and passing tests — with PDF processing, embeddings, RAG, the chat interface, and MCP tool integration following a documented phase-by-phase roadmap.',
+      'DocuMind AI separates the system into three services: a React and Vite frontend, a Node.js and Express backend, and a Python FastAPI AI service. The AI service handles document processing, chunking, embeddings, FAISS retrieval, and LLM answers. Page and sheet references are kept through extraction and chunking, so each answer can cite its source. The project is complete and supports PDF, CSV, XLS, and XLSX uploads.',
+  },
+  {
+    id: 'visa-application-backend',
+    name: 'Visa Application Management Backend',
+    category: 'Backend / Workflow',
+    status: 'In Development',
+    label: 'MVP',
+    description:
+      'Backend for a visa application management MVP. Handles payments, accounts, applicant forms, and staff approval, with Stripe Checkout and signature-verified webhooks.',
+    techStack: ['Node.js', 'Express 5', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'Redis', 'BullMQ', 'Stripe'],
+    highlights: [
+      'Stripe Checkout with signature-verified, deduplicated webhooks and a capped-retry stale-event sweeper',
+      'Record-first payment handling: late or amount-mismatched payments go to staff review',
+      'Idempotent admin approval that creates exactly one order',
+      'JWT authentication, single-use hashed activation links, and ownership checks',
+      'Redis-backed rate limiting on login, activation, and staff routes',
+      '88 automated integration tests',
+    ],
+    githubUrl: '',
+    liveUrl: '',
+    caseStudy:
+      'The Visa Application Management Backend is an MVP in development. It handles payments, accounts, applicant forms, and staff approval. Payments use Stripe Checkout with signature-verified, deduplicated webhooks and a capped-retry stale-event sweeper. A record-first payment flow routes late or amount-mismatched payments to staff review. Admin approval is idempotent and creates exactly one order. Authentication uses JWT, single-use hashed activation links, and ownership checks, with Redis-backed rate limiting on login, activation, and staff routes. The project has 88 automated integration tests.',
   },
   {
     id: 'ai-meeting-summarizer',
     name: 'AI Meeting Summarizer Agent',
     category: 'AI / LLM',
-    label: 'Personal / Learning Project',
+    label: 'Personal Project',
     description:
       'A Python-based AI agent using the OpenAI API to process meeting transcripts and generate structured meeting summaries.',
     techStack: ['Python', 'OpenAI API', 'AI Agent'],
@@ -250,9 +275,9 @@ export const projects: Project[] = [
   },
   {
     id: 'csv-query-agent',
-    name: 'CSV / Excel Data Query & Reporting Agent',
+    name: 'AI Data Query Agent',
     category: 'AI / LLM',
-    label: 'Personal / Learning Project',
+    label: 'Personal Project',
     description:
       'An AI agent capable of working with CSV and Excel datasets, answering natural-language questions about the data.',
     techStack: ['Python', 'OpenAI API', 'Tool / Function Calling'],
@@ -266,13 +291,13 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     caseStudy:
-      'Built an AI agent that accepts CSV and Excel datasets and answers natural-language questions. Using tool/function calling, the agent translates user queries into data operations — filtering records, aggregating salary data, sorting employees by seniority — and generates natural-language summary reports from the results.',
+      'Built an AI agent that accepts CSV and Excel datasets and answers natural-language questions. Using tool/function calling, the agent translates user queries into data operations - filtering records, aggregating salary data, sorting employees by seniority - and generates natural-language summary reports from the results.',
   },
   {
     id: 'database-agent',
     name: 'Database Agent',
     category: 'AI / LLM',
-    label: 'Personal / Learning Project',
+    label: 'Personal Project',
     description:
       'An AI-powered database agent that allows users to interact with database records through natural-language prompts.',
     techStack: ['Python', 'OpenAI / GenAI', 'Database'],
@@ -292,13 +317,13 @@ export const projects: Project[] = [
 ];
 
 export const aiProgression = [
-  { stage: 'MERN / Backend Engineering', status: 'Professional' },
+  { stage: 'Node.js / Backend Engineering', status: 'Professional' },
   { stage: 'Python', status: 'Building' },
   { stage: 'OpenAI API', status: 'Building' },
   { stage: 'AI Agents', status: 'Building' },
   { stage: 'Tool / Function Calling', status: 'Building' },
-  { stage: 'RAG / MCP', status: 'Currently Exploring' },
-  { stage: 'FastAPI / CrewAI', status: 'Currently Exploring' },
+  { stage: 'RAG / MCP', status: 'Learned' },
+  { stage: 'FastAPI / CrewAI', status: 'Learned' },
 ];
 
 export const aiTechnologies = [
@@ -308,11 +333,12 @@ export const aiTechnologies = [
   { name: 'Python AI Agents', status: 'Building' },
   { name: 'Tool / Function Calling', status: 'Building' },
   { name: 'Prompt Engineering', status: 'Building' },
-  { name: 'RAG', status: 'Currently Exploring' },
-  { name: 'MCP', status: 'Currently Exploring' },
-  { name: 'LangChain', status: 'Currently Exploring' },
-  { name: 'FastAPI', status: 'Currently Exploring' },
-  { name: 'CrewAI', status: 'Currently Exploring' },
+  { name: 'RAG', status: 'Learned' },
+  { name: 'FAISS', status: 'Learned' },
+  { name: 'MCP', status: 'Learned' },
+  { name: 'LangChain', status: 'Learned' },
+  { name: 'FastAPI', status: 'Learned' },
+  { name: 'CrewAI', status: 'Learned' },
 ];
 
 export const skills = {
@@ -360,7 +386,7 @@ export const skills = {
 
 export const highlights = [
   { value: '2+', label: 'Years Professional Experience' },
-  { value: '64', label: 'Team Tournament Backend' },
+  { value: '64', label: 'Teams per Tournament Backend' },
   { value: '4,000+', label: 'Provider Listings' },
   { value: '<200ms', label: 'API Response Under Load' },
   { value: 'Multi-Tenant', label: 'HR Architecture' },
@@ -374,13 +400,13 @@ export const education = [
     institution: 'Maulana Abul Kalam Azad University of Technology (MAKAUT), WB',
     degree: 'Bachelor of Technology',
     field: 'Electronics Communication & Engineering',
-    period: '2021 – 2024',
+    period: '2021 - 2024',
   },
   {
     institution: 'WBSCT&VE&SD',
     degree: 'Diploma',
     field: 'Computer Science',
-    period: '2017 – 2020',
+    period: '2017 - 2020',
   },
 ];
 

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, MapPin, Linkedin, Github, Send, Zap, Clock } from 'lucide-react';
+import { Mail, MapPin, Linkedin, Github, Send, Zap } from 'lucide-react';
 import { profile } from '@/data/portfolio';
 import SectionHeading from './SectionHeading';
 import { usePrefersReducedMotion, staggerContainer, fadeUpItem, sectionViewport } from '@/lib/animations';
@@ -29,7 +29,7 @@ export default function Contact() {
         <SectionHeading
           eyebrow="Contact"
           title="Let's build something useful."
-          description="Open to Node.js, backend, MERN, and full-stack roles. Also interested in AI/LLM application opportunities — immediate joiner with a 30 days notice period."
+          description="Open to Node.js backend and AI-enabled backend roles. Also interested in AI/LLM application opportunities - available to join immediately."
         />
 
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
@@ -50,10 +50,6 @@ export default function Contact() {
                 <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-900/60">
                   <Zap className="w-3.5 h-3.5" />
                   {profile.availability}
-                </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                  <Clock className="w-3.5 h-3.5" />
-                  {profile.noticePeriod}
                 </span>
               </div>
               <div className="mt-4">
@@ -172,7 +168,7 @@ export default function Contact() {
               Send Message
             </button>
             <p className="text-[11px] text-slate-400 dark:text-slate-600 text-center">
-              This opens your mail app with the details filled in — just hit send.
+              This opens your mail app with the details filled in - just hit send.
             </p>
           </motion.form>
         </div>

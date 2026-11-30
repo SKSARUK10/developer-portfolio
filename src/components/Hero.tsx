@@ -80,9 +80,9 @@ export default function Hero() {
             >
               <img
                 src="/assets/profile-hero.jpg"
-                srcSet="/assets/profile-hero.jpg 900w, /assets/profile-hero@2x.jpg 1800w"
+                srcSet="/assets/profile-hero.jpg 900w"
                 sizes="(max-width: 768px) 90vw, 45vw"
-                alt="SK Saruk Ali, Node.js and MERN full-stack developer"
+                alt={`${profile.name}, ${profile.title}`}
                 width="900"
                 height="1200"
                 loading="eager"
@@ -117,7 +117,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05]"
           >
-            SK SARUK ALI
+            {profile.name}
           </motion.h1>
 
           {/* Title */}
@@ -128,7 +128,7 @@ export default function Hero() {
             className="mt-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4"
           >
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold font-mono text-gradient">
-              BACKEND-FOCUSED MERN DEVELOPER
+              {profile.title}
             </h2>
           </motion.div>
 
