@@ -197,7 +197,7 @@ export const projects: Project[] = [
       'Backend APIs and an admin dashboard UI for a legislator scorecard platform, covering senators, representatives, votes, activities, and scorecard publishing.',
     techStack: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'REST APIs', 'JWT', 'React', 'Vite', 'Tailwind CSS'],
     highlights: [
-      'Admin dashboard UI built with React, Vite, and Tailwind CSS',
+      'Contributed API integration and UI features to the admin dashboard (React, Vite, Tailwind CSS)',
       'Senator & representative CRUD',
       'Votes & activities management',
       'Admin / Editor review-and-publish workflow',
@@ -208,7 +208,7 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/tgs-saruk/Scorecard_Backend',
     liveUrl: '',
     caseStudy:
-      'The scorecard backend is a layered Node.js/Express service with config, controllers, models, routes, middlewares, validation, and helper modules over MongoDB (Mongoose). It supports a two-role workflow: editors draft changes to senators, representatives, votes, and activities, while admins review, approve, publish, or reject - only admins can delete records or publish live. Legislator, bill, and vote data is fetched from the Quorum API, with JWT-protected endpoints, file uploads, bulk update helpers, and cleanup scripts keeping the dataset consistent. I contributed API integration and UI features to the admin dashboard built with React, Vite, and Tailwind CSS, on top of these APIs..',
+      'The scorecard backend is a layered Node.js/Express service with config, controllers, models, routes, middlewares, validation, and helper modules over MongoDB (Mongoose). It supports a two-role workflow: editors draft changes to senators, representatives, votes, and activities, while admins review, approve, publish, or reject - only admins can delete records or publish live. Legislator, bill, and vote data is fetched from the Quorum API, with JWT-protected endpoints, file uploads, bulk update helpers, and cleanup scripts keeping the dataset consistent. I contributed API integration and UI features to the admin dashboard built with React, Vite, and Tailwind CSS, on top of these APIs.',
   },
   {
     id: 'documind-ai',
