@@ -15,7 +15,7 @@ export default function Footer() {
             <div className="flex items-center gap-2 mb-3">
               <Code2 className="w-5 h-5 text-brand-500" />
               <span className="font-mono font-bold text-sm text-slate-900 dark:text-white">
-                SK SARUK ALI
+                {profile.name}
               </span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed max-w-xs">
@@ -102,7 +102,7 @@ export default function Footer() {
 
         <div className="mt-10 pt-6 border-t border-slate-200 dark:border-slate-800 text-center">
           <p className="text-xs text-slate-400 dark:text-slate-600">
-            © {new Date().getFullYear()} SK Saruk Ali. All rights reserved.
+            (c) {new Date().getFullYear()} {profile.name}. All rights reserved.
           </p>
         </div>
       </div>

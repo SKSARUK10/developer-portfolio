@@ -43,7 +43,7 @@ export default function Navbar() {
           >
             <img
               src="/assets/profile-avatar.jpg"
-              alt="SK Saruk Ali"
+              alt={profile.name}
               width="48"
               height="48"
               className="h-10 w-10 rounded-full object-cover ring-2 ring-white/80 dark:ring-slate-800"

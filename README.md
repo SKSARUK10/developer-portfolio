@@ -1,14 +1,16 @@
-# SK Saruk Ali — Developer Portfolio
+# SK Saruk Ali - Developer Portfolio
 
-Personal portfolio website for **SK Saruk Ali**, a Node.js & MERN Full-Stack Developer with 2+ years of professional experience, also building practical expertise in AI/LLM application development.
+Personal portfolio website for **Sk Saruk Ali**, a Node.js Backend Developer with AI-enabled backend work and earlier MERN full-stack experience, with 2+ years of professional experience and practical AI/LLM application development.
 
-🔗 **Live:** [developer-portfolio](https://github.com/SKSARUK10/developer-portfolio)
+**Live:** [sk-saruk.netlify.app](https://sk-saruk.netlify.app)
+
+**Repository:** [developer-portfolio](https://github.com/SKSARUK10/developer-portfolio)
 
 ---
 
 ## About
 
-Backend-focused MERN Developer and AI/LLM Application Developer based in Kolaghat, West Bengal, India. Experienced in building production-ready APIs, scalable applications, and practical AI-powered solutions across gaming, healthcare, HR management, civic-tech, and mobile platforms.
+Node.js Backend Developer with AI-enabled backend work and earlier MERN full-stack experience, based in Kolaghat, West Bengal, India. Experienced in building production APIs, scalable applications, and practical AI-powered solutions across gaming, healthcare, HR management, civic-tech, and mobile platforms.
 
 ---
 
@@ -42,7 +44,7 @@ Backend-focused MERN Developer and AI/LLM Application Developer based in Kolagha
 - Smooth scroll animations and section reveal with Framer Motion
 - Dark / light mode with system preference detection
 - Scroll progress indicator
-- Responsive design — mobile, tablet, desktop
+- Responsive design - mobile, tablet, desktop
 - Sections: Hero, About, Highlights, Experience, Projects, Skills, AI Engineering, Architecture, Education, Contact, Footer
 
 ---
@@ -51,14 +53,15 @@ Backend-focused MERN Developer and AI/LLM Application Developer based in Kolagha
 
 | Project | Category | Stack |
 |---|---|---|
-| Bracketocracy | Gaming / Tournament Platform | Node.js, Express.js, MongoDB, REST APIs |
-| Multi-Tenant HR Management System | HR / SaaS | Node.js, Express.js, MongoDB, JWT, RBAC |
-| HerPlan | Healthcare / Directory Platform | Node.js, PostgreSQL, REST APIs |
-| Supabase Bible Mobile Applications | Mobile / Offline-first | React Native, Supabase, SQLite |
-| Legislator Scorecard System | Civic Tech | Node.js, Express.js, MongoDB, JWT, Quorum API |
-| DocuMind AI | AI / MERN — RAG Document Assistant | React, Node.js, Express.js, FastAPI, FAISS, MongoDB |
+| Gaming Tournament Platform | Gaming / Tournament Platform (Bracketocracy) | Node.js, Express.js, MongoDB, REST APIs |
+| Multi-tenant HR Management System | HR / SaaS | Node.js, Express.js, MongoDB, JWT, RBAC |
+| Childcare Directory Platform | Healthcare / Directory Platform (HerPlan) | Node.js, PostgreSQL, REST APIs |
+| Bible Mobile App | Mobile / Offline-first | React Native, Supabase, SQLite |
+| Legislator Scorecard Platform | Civic Tech | Node.js, Express.js, MongoDB, JWT, Quorum API, React, Vite, Tailwind CSS |
+| DocuMind AI | AI / MERN - RAG Document Assistant | React, Node.js, Express.js, FastAPI, FAISS, MongoDB |
+| Visa Application Management Backend | Backend / Workflow - In Development (MVP) | Node.js, Express 5, TypeScript, PostgreSQL, Drizzle ORM, Redis, BullMQ, Stripe |
 | AI Meeting Summarizer Agent | AI / LLM | Python, OpenAI API |
-| CSV / Excel Data Query Agent | AI / LLM | Python, OpenAI API, Tool Calling |
+| AI Data Query Agent | AI / LLM | Python, OpenAI API, Tool Calling |
 | Database Agent | AI / LLM | Python, OpenAI / GenAI |
 
 ---
@@ -113,17 +116,17 @@ npm run lint
 
 ```
 src/
-├── components/         # UI components (Hero, Navbar, Projects, Contact, etc.)
-├── data/
-│   └── portfolio.ts    # All portfolio content — edit here to update the site
-├── hooks/              # Custom React hooks
-├── lib/
-│   └── animations.ts   # Framer Motion animation variants
-├── App.tsx
-├── main.tsx
-└── index.css
+|-- components/         # UI components (Hero, Navbar, Projects, Contact, etc.)
+|-- data/
+|   `-- portfolio.ts    # All portfolio content - edit here to update the site
+|-- hooks/              # Custom React hooks
+|-- lib/
+|   `-- animations.ts   # Framer Motion animation variants
+|-- App.tsx
+|-- main.tsx
+`-- index.css
 public/
-└── assets/             # Images and static files
+`-- assets/             # Images and static files
 ```
 
 ---
@@ -143,5 +146,5 @@ Edit that file to update any section of the site without touching component code
 ## Contact
 
 - **Email:** saruksoft2000@gmail.com
-- **LinkedIn:** [sk-saruk-ali](https://www.linkedin.com/in/sk-saruk-ali-b6723a207/)
-- **GitHub:** [SKSARUK10](https://github.com/SKSARUK10?tab=repositories)
+- **LinkedIn:** [sk-saruk-ali](https://linkedin.com/in/sk-saruk-ali-b6723a207)
+- **GitHub:** [SKSARUK10](https://github.com/SKSARUK10)

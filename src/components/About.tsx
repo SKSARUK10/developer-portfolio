@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Server, Database, Cpu, Shield } from 'lucide-react';
-import { aboutText } from '@/data/portfolio';
+import { aboutText, profile } from '@/data/portfolio';
 import SectionHeading from './SectionHeading';
 import { usePrefersReducedMotion, staggerContainer, fadeUpItem, sectionViewport } from '@/lib/animations';
 
@@ -51,7 +51,7 @@ export default function About() {
               <div className="flex items-center gap-4">
                 <img
                   src="/assets/profile-avatar.jpg"
-                  alt="SK Saruk Ali"
+                  alt={profile.name}
                   width="160"
                   height="160"
                   loading="lazy"
@@ -59,7 +59,7 @@ export default function About() {
                 />
                 <div>
                   <p className="text-xs font-mono uppercase tracking-wider text-brand-500">Developer profile</p>
-                  <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Node.js · MERN · APIs · AI/LLM</p>
+                  <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Node.js / Backend / APIs / AI/LLM</p>
                 </div>
               </div>
               <p className="text-base sm:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -88,7 +88,7 @@ export default function About() {
             >
               <img
                 src="/assets/working-4x3.jpg"
-                alt="SK Saruk Ali working at his desk, writing code"
+                alt={`${profile.name} working at his desk, writing code`}
                 width="1200"
                 height="900"
                 loading="lazy"

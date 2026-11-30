@@ -53,7 +53,7 @@ export default function Architecture() {
         <SectionHeading
           eyebrow="How I Build"
           title="Engineering approach."
-          description="How I think about system architecture — for web applications and AI/LLM systems. Not every project follows this exact pattern, but these principles guide my design decisions."
+          description="How I think about system architecture - for web applications and AI/LLM systems. Not every project follows this exact pattern, but these principles guide my design decisions."
         />
 
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">

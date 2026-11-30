@@ -22,7 +22,7 @@ export default function Skills() {
         <SectionHeading
           eyebrow="Technical Skills"
           title="Technologies I work with."
-          description="Categorized by domain — no inflated percentages, just what I use professionally and what I'm building with."
+          description="Categorized by domain - no inflated percentages, just what I use professionally and what I'm building with."
         />
 
         <motion.div

@@ -27,11 +27,18 @@ export default function ProjectCard({ project }: Props) {
         {/* Header */}
         <div className="flex items-start justify-between gap-4 mb-4">
           <div className="flex-1 min-w-0">
-            {project.label && (
-              <span className="inline-block px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold uppercase tracking-wider bg-amber-100 dark:bg-amber-950/40 text-amber-700 dark:text-amber-400 mb-2">
-                {project.label}
-              </span>
-            )}
+            <div className="flex flex-wrap items-center gap-2 mb-2">
+              {project.label && (
+                <span className="inline-block px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold uppercase tracking-wider bg-amber-100 dark:bg-amber-950/40 text-amber-700 dark:text-amber-400">
+                  {project.label}
+                </span>
+              )}
+              {project.status && (
+                <span className="inline-block px-2.5 py-1 rounded-md text-[10px] font-mono font-semibold uppercase tracking-wider bg-emerald-100 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400">
+                  {project.status}
+                </span>
+              )}
+            </div>
             <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white truncate">
               {project.name}
             </h3>
@@ -91,7 +98,7 @@ export default function ProjectCard({ project }: Props) {
             Case Study
             <ChevronDown className={`w-3.5 h-3.5 transition-transform ${expanded ? 'rotate-180' : ''}`} />
           </button>
-          {project.githubUrl ? (
+          {project.githubUrl && (
             <a
               href={project.githubUrl}
               target="_blank"
@@ -102,16 +109,8 @@ export default function ProjectCard({ project }: Props) {
               <Github className="w-3.5 h-3.5" />
               Code
             </a>
-          ) : (
-            <span
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 text-slate-300 dark:text-slate-700 cursor-not-allowed"
-              title="URL to be configured"
-            >
-              <Github className="w-3.5 h-3.5" />
-              Code
-            </span>
           )}
-          {project.liveUrl ? (
+          {project.liveUrl && (
             <a
               href={project.liveUrl}
               target="_blank"
@@ -122,14 +121,6 @@ export default function ProjectCard({ project }: Props) {
               <ExternalLink className="w-3.5 h-3.5" />
               Live Demo
             </a>
-          ) : (
-            <span
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-800 text-slate-300 dark:text-slate-700 cursor-not-allowed"
-              title="URL to be configured"
-            >
-              <ExternalLink className="w-3.5 h-3.5" />
-              Live Demo
-            </span>
           )}
         </div>
 
